@@ -1,0 +1,19 @@
+{
+  "name": "@rednote/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@rednote/shared": "workspace:*",
+    "@rednote/browser-runtime": "workspace:*",
+    "@rednote/platform-adapters": "workspace:*",
+    "@rednote/content-engine": "workspace:*",
+    "@rednote/policy": "workspace:*",
+    "@rednote/storage": "workspace:*",
+    "@rednote/agent-core": "workspace:*"
+  }
+}

@@ -1,0 +1,34 @@
+node_modules/
+dist/
+.npm-cache/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+
+# Cache and temp directories
+.global-npm/
+.home-tmp/
+.pnpm-store/
+.bb-browser/
+packages/.home-tmp/
+
+# macOS
+.DS_Store
+
+# Database and user data
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# IDE
+.vscode/
+.idea/
+
+# Debug / test scripts
+scripts/debug-*
+scripts/test-*
+
+# Internal planning docs (not for public repo)
+docs/superpowers/
